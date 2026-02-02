@@ -1,0 +1,16 @@
+Lab 2 Part 1
+
+1. Results 1 is 2 
+Reason is both b and a are integers. When you dived two integers, it does integer division, which means its removes the decimal. 
+
+2. Result 2 is 2 
+Reason is the % is called a modulus operator. It gives the remainder when dividing two numbers. For example 12 / 5 = 2 with a remainder of 2 so 12 % 5 is 2.  
+
+3. The output is 3.333..
+Reason is both x and y are doubles. When you divide the doubles you get a decimal answer. 
+
+4. The result is 6.33333
+Reason is because, (a + b + c) = (5 + 12 + 2) = 19. This is an int. Then  we divide by y which is 3.0. When you divide an int by a double its converts the int to a double first so 19.0 / 3.0 would be 6.333...
+
+5. Result 5 is 2.4 
+The reason is static_cast<double>(b) converts b from an integer to a double. So it becomes 12.0 to 12. Now 12.0 / 5, from here since one of them is a double, C++ does regular division instead of integer divison so it gets us 2.4
